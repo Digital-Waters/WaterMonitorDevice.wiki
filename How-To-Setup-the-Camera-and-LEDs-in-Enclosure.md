@@ -6,6 +6,7 @@ This page assumes you already have your Raspberry Pi up and running.
 ## Tools Needed
 * Electrical tape
 * Wire cutters / wire stripper
+* Scissors
 * Optional painters masking tape
 
 ## Parts Needed
@@ -17,28 +18,29 @@ This page assumes you already have your Raspberry Pi up and running.
 ![PXL_20240916_162455956](https://github.com/user-attachments/assets/cb2dbfe6-a601-41d2-a312-8e8a5d6ef24c)
 
 ## Instructions
-1. Cut and strip casing of LED and female pin head wires to appropriate length from where your camera will be to where the Raspberry Pi is in your enclosure. 
+1. Create the light diffusor by cutting the shape of your photo chamber entry out of a blank, white sheet of paper. 
+2. Cut and strip casing of LED and female pin head wires to appropriate length from where your camera will be to where the Raspberry Pi is in your enclosure. 
 ![PXL_20240916_162759082](https://github.com/user-attachments/assets/6d7d0cfe-8a4a-42db-965a-90061b7cd54e)
 ![PXL_20240916_163027914](https://github.com/user-attachments/assets/675ede6d-b2a3-4364-a88c-1eaa87764cea)
-2. Line up the two ground (black) LED wires opposite the black female pin head wire. Do the same for the three white wires
+3. Line up the two ground (black) LED wires opposite the black female pin head wire. Do the same for the three white wires
 ![PXL_20240916_163243348](https://github.com/user-attachments/assets/9213118a-8faf-4b39-98de-1e91da45cf4a)
-3. With your fingers, twist the three wires together so that there is plenty of contact between all three wires.
+4. With your fingers, twist the three wires together so that there is plenty of contact between all three wires.
 ![PXL_20240916_163514991](https://github.com/user-attachments/assets/be16ffbc-726d-4a89-889a-60b957de6772)
-4. Cover the exposed wire up with electrical wire. 
+5. Cover the exposed wire up with electrical wire. 
 ![PXL_20240916_163755511 MP](https://github.com/user-attachments/assets/42aecc4b-3fb1-4a23-9af2-b8bce3de76b0)
-5. Position the two LEDs on the underside of the diffuser. Space them so there is enough room for the camera to fit between the two LEDs. 
+6. Position the two LEDs on the underside of the diffuser. Space them so there is enough room for the camera to fit between the two LEDs. 
 ![PXL_20240916_163906908](https://github.com/user-attachments/assets/e131b310-70ad-47bc-a317-abe35ac6c877)
-6. User painters tape (it forgives mistakes best) to secure the LEDs in place.
+7. User painters tape (it forgives mistakes best) to secure the LEDs in place.
 ![PXL_20240916_163956328](https://github.com/user-attachments/assets/395ae2bd-3247-40d9-8220-ded7c7f81774)
-7. Flip the diffuser over, place and secure the camera in between the two LEDs.
+8. Flip the diffuser over, place and secure the camera in between the two LEDs.
 ![PXL_20240916_164035491](https://github.com/user-attachments/assets/6b2ac566-f150-4308-a51d-7a0992c2bbb0)
 
 You should now have a diffuser with wiring for the LEDs and camera hanging out. Connect them to your Raspberry Pi.
 
-8. For the white LED wire, connect it to pin 17 on your Raspberry Pi's GPIO pins. Connect the black wire to one of your available ground pins on your GPIO pins.
-9. Connect the camera ribbon wire to the camera ribbon wire receptacle on the Raspberry Pi.
-10. Attach your diffuser / camera unit to your enclosure (painters tape is recommended). 
-11. Attach the photo chamber so that the opening aligns with the diffuser.
-12. Secure the photo chamber to your waterproof electronics enclosure.
+9. For the white LED wire, connect it to pin 17 on your Raspberry Pi's GPIO pins. Connect the black wire to one of your available ground pins on your GPIO pins.
+10. Connect the camera ribbon wire to the camera ribbon wire receptacle on the Raspberry Pi.
+11. Attach your diffuser / camera unit to your enclosure (painters tape is recommended). 
+12. Attach the photo chamber so that the opening aligns with the diffuser.
+13. Secure the photo chamber to your waterproof electronics enclosure.
 
 You're now ready to start taking photos under water!
