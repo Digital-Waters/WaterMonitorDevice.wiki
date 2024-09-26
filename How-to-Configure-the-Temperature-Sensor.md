@@ -10,6 +10,7 @@ This page provides instructions for setting up a DS18B20 temperature sensor on a
 - DS18B20 Waterproof Temperature Sensor
 - Jumper wires (female-to-female preferred)
 - Raspberry Pi Zero 2 W
+![Temperature Sensor](https://raw.githubusercontent.com/Digital-Waters/WaterMonitorDevice/92203dc4d35e4055cf9c48d392b4888d33e8b47c/Temerature_sensor.jpg)
 
 ## Instructions
 
