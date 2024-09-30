@@ -1,7 +1,7 @@
 # GPS Sensor Setup
 
 This guide will show how to set up the GPS sensor.
-![GPS Sensor](https://github.com/Digital-Waters/WaterMonitorDevice/blob/Wiki_Images/Gpusensor.jpg?raw=true)
+<img src="https://github.com/Digital-Waters/WaterMonitorDevice/blob/Wiki_Images/Gpusensor.jpg?raw=true" alt="GPS Sensor" width="400"/>
 
 ## Tools Needed
 - USB-to-TTL Serial Cable (if you're using a USB GPS module)
