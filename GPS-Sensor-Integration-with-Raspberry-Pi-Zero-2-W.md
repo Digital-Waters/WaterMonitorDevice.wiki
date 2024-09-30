@@ -1,6 +1,9 @@
-# GPS Sensor Setup and Initialization
+# GPS Sensor Setup
+
+This guide will show how to set up the GPS sensor.
 
 This page provides instructions for setting up a GPS sensor on a Raspberry Pi Zero 2 W to capture location and time data using the provided Python code.
+![GPS Sensor](https://github.com/Digital-Waters/WaterMonitorDevice/blob/Wiki_Images/Gpusensor.jpg?raw=true)
 
 ## Tools Needed
 - USB-to-TTL Serial Cable (if you're using a USB GPS module)
