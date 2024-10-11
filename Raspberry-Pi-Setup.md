@@ -14,7 +14,7 @@ Start here if you got a brand new Raspberry Pi Zero 2 W (RPi for short, our offi
 1. Download the [official Raspberry Pi OS Imager software](https://www.raspberrypi.com/software/) if you don't already have it.
 2. Select the latest stable / legacy OS (Bullseye), your target device (RPi Zero 2 W), and your SD card (in your SD card reader, connected to your computer).
 ![rpi os imager1](https://github.com/user-attachments/assets/e5d356fa-099c-45b2-867a-28aa94d3ca32)
-3. Apply OS customization settings so that your device will automatically connect to your wifi and be immediately accessible to you via SSH once.
+3. Apply OS customization settings so that your device will automatically connect to your wifi and be immediately accessible to you via SSH.
 ![rpi os imager2](https://github.com/user-attachments/assets/5d3b1bc3-7285-4179-8dee-d2549203db9d)
 ![rpi os imager3](https://github.com/user-attachments/assets/f0a195ed-88ee-4f5e-ae9b-1104ad9326a9)
 4. Create the OS image on the SD card.
