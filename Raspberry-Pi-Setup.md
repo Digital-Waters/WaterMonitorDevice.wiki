@@ -2,7 +2,7 @@ Start here if you got a brand new Raspberry Pi Zero 2 W (RPi for short, our offi
 
 ### Tools Needed
 * [Raspberry Pi OS Imager](https://www.raspberrypi.com/software/) (software)
-* Micro SD card reader. To copy your RPi OS to.
+* Micro SD card reader. To copy your RPi OS to **WARNING: IT WILL BE FORMATTED**
 * An SSH client (e.g. [Putty](https://putty.org) for Windows)
 
 ### Parts Needed
