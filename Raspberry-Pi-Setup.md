@@ -32,10 +32,13 @@ Ensure you have version 11 (bullseye)
 
 That's it! You have a fully updated and stable Raspberry Pi that is ready to be setup with Digital Waters monitoring hardware and software. 
 
+# Running Our Software
+
 To run our software without errors, you'll need to install some libraries. run the following commands:
-* Follow the instructions to [setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software)
-* (instructions for IMX 219 here)
+* Follow the Bullseye instructions to [setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
+* <instructions for IMX 219 here>
 * `pip install pynmea2`
 * `pip install pytz`
 * `pip install requests-toolbelt`
-* create a folder in your home directory, copy our source files into it. 
+* create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
+* Run our monitoring software from the CLI with `python /home/username/dw/mainloop.py`
