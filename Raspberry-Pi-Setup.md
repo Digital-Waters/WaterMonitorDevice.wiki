@@ -42,4 +42,4 @@ To run our software without errors, you'll need to install some libraries. run t
 * `pip install pytz`
 * `pip install requests-toolbelt`
 * create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
-* Run our monitoring software from the CLI with `python /home/username/dw/mainloop.py`
+* Run our monitoring software from the CLI with `python mainloop.py`
