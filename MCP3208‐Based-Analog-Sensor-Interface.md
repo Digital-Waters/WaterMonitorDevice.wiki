@@ -8,18 +8,45 @@ The components used in this design comprise:
 - An INA333 Zero-Drift Monolithic Instrumentation Amplifier ([Link](https://www.ti.com/product/INA333))
 - A REF3425 2.5V Low-drift voltage reference ([Link](https://www.ti.com/product/REF3425))
 - A Raspberry Pi Zero/W ([Link](https://www.raspberrypi.com/products/raspberry-pi-zero/))
-- Measurement Probe (pH or ORP glass bulb type) ([Link](https://atlas-scientific.com/probes/consumer-grade-ph-probe/). You can also use a 0-5V floating variable voltage supply here instead.
+- Measurement Probe (pH or ORP glass bulb type. [Link](https://atlas-scientific.com/probes/consumer-grade-ph-probe/)). You can also use a 0-5V floating variable voltage supply here instead.
 - Various SMD to DIP carrier boards + header pins if necessary 
 - Breadboard + Jumper wires + 5-position Male-Female ribbon cable or M-F jumper wires
-- 2-3 x 1uF/16V+ electrolytic or ceramic capacitors
+- 1x 47k 1% metal film resistor
+- 4 x 1uF/16V+ electrolytic or ceramic capacitors
 - 1 x 10uF/16V+ electrolytic or ceramic capacitor
-- 1-2 x 0.1uF/16V+ electrolytic or ceramic capacitors
+- 2 x 0.1uF/16V+ electrolytic or ceramic capacitors
 - A 5V DC supply (while it is possible to run the circuit directly from the RPi's 5V header pin, this can put stress on the USB power supply used to power the Pi)
 
 For breadboarding, carefully solder each SMD component to an appropriate DIP carrier board. Also solder in the header pins. In order to keep the pins straight, I like to place the headers into a breadboard and then place the carrier board on top before soldering in order to keep everything correctly spaced and square.
 
-Because the sampling frequency of this circuit is essentially DC and to simplify the prototype, there is no anti-aliasing filter at the input to the ADC. For better noise performance and increased sampling  throughput, an appropriate passive or active RC filter should be placed directly before the ADC input pin. 
+Because the sampling frequency of this circuit is essentially DC, and to simplify the prototype, there is no anti-aliasing filter at the input to the ADC. For better noise performance and increased sampling throughput, an appropriate passive or active RC filter should be placed directly before the ADC input pins. 
 
 # Schematic / Circuit layout
+
+![pH_Analog](https://github.com/user-attachments/assets/801046fd-cd8e-4cd9-8432-714e0e2e35bb)
+![MCP3208_Base](https://github.com/user-attachments/assets/158954d5-6cb8-4549-84fa-504f0dbfc6dc)
+![REF_2 5V](https://github.com/user-attachments/assets/a4a14f31-db4d-4475-88ad-acc8d522f653)
+
+For the purposes of prototyping, then GND and Analog_GND are the same signal. Also the +2.5V_REF and Vref_2.5V are the same.
+The power supply rails are (poorly) decoupled using 1uF and 0.1uF capacitors. The VRef input and output on the REF3425 (incorrectly labeled as 3025 on the schematic above) use a 1uF and 10uF capacitor on the input and output, respectively. For better performance, add additional 1uF and 0.1uF capacitors to the supply rails near each IC. Thee are ommitted for testing and breadboarding purposes because breadboarding...
+
+![BreadBoard_ADC_IFC drawio](https://github.com/user-attachments/assets/9ae8cd68-88d1-4ab8-a1af-8b5abf8dcf78)
+
+
+![RPi_SPI_Pinout](https://github.com/user-attachments/assets/096a81d7-b718-4406-a9a7-0926d4394343)
+
+Connect the SPI output from the breadboard to the Raspberry Pi GPIO header as shown in the table below.
+
+SPI to RPi Header
+
+| Breadboard | RPi Pin Name | RPi Header Pin|
+|:----------:|:------------:|:--------------:|
+| SPI_GND    |  GND         | 39,34,30,25,20 |
+| SPI_SCLK   | SPI0_SCLK    | 23             |
+| SPI_MISO   | SPI0_MISO    | 21             |
+| SPI_MOSI   | SPI0_MOSI    | 19             |
+| SPI_CS     | SPI0_CE0     | 24             |
+
+
 
 
