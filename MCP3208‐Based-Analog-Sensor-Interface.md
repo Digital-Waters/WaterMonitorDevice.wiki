@@ -30,7 +30,8 @@ Because the sampling frequency of this circuit is essentially DC, and to simplif
 For the purposes of prototyping, then GND and Analog_GND are the same signal. Also the +2.5V_REF and Vref_2.5V are the same.
 The power supply rails are (poorly) decoupled using 1uF and 0.1uF capacitors. The VRef input and output on the REF3425 (incorrectly labeled as 3025 on the schematic above) use a 1uF and 10uF capacitor on the input and output, respectively. For better performance, add additional 1uF and 0.1uF capacitors to the supply rails near each IC. Thee are ommitted for testing and breadboarding purposes because breadboarding...
 
-![BreadBoard_ADC_IFC drawio](https://github.com/user-attachments/assets/9ae8cd68-88d1-4ab8-a1af-8b5abf8dcf78)
+
+![BreadBoard_ADC_IFC drawio](https://github.com/user-attachments/assets/71e99b84-7552-48b2-8147-b51bbeca04f5)
 
 
 ![RPi_SPI_Pinout](https://github.com/user-attachments/assets/096a81d7-b718-4406-a9a7-0926d4394343)
