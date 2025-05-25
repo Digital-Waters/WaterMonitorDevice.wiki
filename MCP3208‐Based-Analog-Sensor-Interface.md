@@ -60,7 +60,7 @@ SPI to RPi Header
 | SPI_CS     | SPI0_CE0     | 24             |
 
 
-For the GND pin you can use any of the RPi pins listed or any other ground pin. List above are just the ones I found most convenient.
+For the GND pin you can use any one of the RPi ground pins. Listed above are just the ones I found most convenient.
 
 
 
