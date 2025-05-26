@@ -30,7 +30,11 @@ The components used in this design comprise:
 
 For breadboarding, carefully solder each SMD component to an appropriate DIP carrier board. Also solder in the header pins. In order to keep the pins straight, I like to place the headers into a breadboard and then place the carrier board on top before soldering in order to keep everything correctly spaced and square.
 
-Because the sampling frequency of this circuit is essentially DC, and to simplify the prototype, there is no anti-aliasing filter at the input to the ADC. For better noise performance and increased sampling throughput, an appropriate passive or active RC filter should be placed directly before the ADC input pins. 
+![IMG_20250426_122221](https://github.com/user-attachments/assets/cba7d58d-4b56-4ef5-af8a-fc81077faa1a)
+![IMG_20250426_123108](https://github.com/user-attachments/assets/128fb4ba-f480-4c3d-8ddf-c4e224dadf2f)
+![IMG_20250426_123120](https://github.com/user-attachments/assets/01c4a450-5ddb-4083-825e-b5f30117b321)
+![IMG_20250426_123319](https://github.com/user-attachments/assets/a2648da6-370b-4f79-82bf-5ef6a06e6973)
+
 
 # Schematic / Circuit layout
 
@@ -40,6 +44,8 @@ Because the sampling frequency of this circuit is essentially DC, and to simplif
 
 For the purposes of prototyping, then GND and Analog_GND are the same signal. Also the +2.5V_REF and Vref_2.5V are the same.
 The power supply rails are (poorly) decoupled using 1uF and 0.1uF capacitors. The VRef input and output on the REF3425 (incorrectly labeled as 3025 on the schematic above) use a 1uF and 10uF capacitor on the input and output, respectively. For better performance, add additional 1uF and 0.1uF capacitors to the supply rails near each IC. Thee are ommitted for testing and breadboarding purposes because breadboarding...
+
+Because the sampling frequency of this circuit is essentially DC, and to simplify the prototype, there is no anti-aliasing filter at the input to the ADC. For better noise performance and increased sampling throughput, an appropriate passive or active RC filter should be placed directly before the ADC input pins. 
 
 
 ![BreadBoard_ADC_IFC drawio](https://github.com/user-attachments/assets/71e99b84-7552-48b2-8147-b51bbeca04f5)
