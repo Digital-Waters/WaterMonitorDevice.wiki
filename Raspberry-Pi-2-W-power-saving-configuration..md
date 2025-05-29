@@ -6,7 +6,7 @@ By disabling unused services and turning off unused features of the chip via the
 
 - Navigate to /boot/firmware
 
-`cd /boot/firmware'
+`cd /boot/firmware`
 
 - Edit the config file with your choice of editors (you'll have to use sudo):
 
