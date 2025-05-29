@@ -74,11 +74,9 @@ $ tvservice -o
 
 
 ### USB power
-Turn off USB port power for 10 seconds (note the register address may differ according to the board family)
+Turn off USB port power (note the register address may differ according to the board family)
 <pre>
 $ echo 0 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
-sleep 10
-$ echo 1 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
 </pre>
 
 ### Wifi Radio
