@@ -81,9 +81,9 @@ $ echo 0 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
 
 ### Wifi Radio
 The Wifi radio seems to use about 10 - 20mA average for a decent Wifi signal. Probably more when the signal is weak (TBC).
-Turn off the Wifi for 30 seconds, attempt to connect for 10 seconds, turn off again. Note that this should be tweaked 
-depending on how long it takes to connect to the phone app. 10 seconds is a long time power-wise. If we can get away 
-with 5 seconds, that would be better. 
+Turn off the Wifi for 30 seconds, attempt to connect for 5 seconds, turn off again. Note that this should be tweaked 
+depending on how long it takes to connect to the phone app. 5 seconds is a long time power-wise. If we can get away 
+with less, that would be better. 
 This can be accomplished many ways but the "Linux-y" way to do it is to create a system service or run a cron job. 
 I used the info [here](https://linuxconfig.org/how-to-execute-less-than-1-minute-intervals-jobs-using-cron-time-based-scheduler) 
 to write this example. The script file is `wifi_probe.sh` which will be copied to /usr/bin with the appropriate permissions set (prob 755 root:root)
