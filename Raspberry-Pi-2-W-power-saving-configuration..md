@@ -80,7 +80,7 @@ $ echo 0 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
 </pre>
 
 ### Wifi Radio
-The Wifi radio seems to use about 10mA average for a decent Wifi signal. Probably more when the signal is weak (TBC).
+The Wifi radio seems to use about 10 - 20mA average for a decent Wifi signal. Probably more when the signal is weak (TBC).
 Turn off the Wifi for 30 seconds, attempt to connect for 10 seconds, turn off again. Note that this should be tweaked 
 depending on how long it takes to connect to the phone app. 10 seconds is a long time power-wise. If we can get away 
 with 5 seconds, that would be better. 
