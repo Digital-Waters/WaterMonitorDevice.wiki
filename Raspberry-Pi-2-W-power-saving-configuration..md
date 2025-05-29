@@ -20,7 +20,13 @@ By disabling unused services and turning off unused features of the chip via the
 
 `display_auto_detect=0`
 
-- Turn off HDMI by commenting out the `dtoverlay` line:
+- Turn off composite video
+<pre>
+# disable composite video output
+enable_tvout=0
+</pre>
+
+- Turn off HDMI support by commenting out the `dtoverlay` line (this is necessary for disabling the real power hog later):
 <pre>
 # Enable DRM VC4 V3D driver
 #dtoverlay=vc4-kms-v3d
@@ -58,25 +64,33 @@ enable_uart=0
 
 
 ## Additional script based power savings (post-boot)
-These can be added as a systemd service. Details to follow.
+These can (should) be added as a systemd service. Details to follow.
+
+### HDMI
+Turn off the HDMI drivers. This depends on using the Bullseye release of the OS. It *will not work* with Bookworm. Note that you'll have to comment out the dtoverlay in the config.txt file as explained above in the HDMI section.
+<pre>
+> tvservice -o
+</pre>
+
 
 ### USB power
 Turn off USB port power for 10 seconds (note the register address may differ according to the board family)
 <pre>
-echo 0 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
+> echo 0 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
 sleep 10
-echo 1 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
+> echo 1 | sudo tee /sys/devices/platform/soc/3f980000.usb/buspower >/dev/null
 </pre>
 
 ### Wifi Radio
 The Wifi radio seems to use about 10mA average for a decent Wifi signal. Probably more when the signal is weak (TBC).
 Turn off the Wifi for 30 seconds, attempt to connect for 10 seconds, turn off again. Monitor for a disconnect and 
 <pre>
-&gt; 
 
-<pre>
 
-## Remove unused services
+</pre>
+
+## TODO: Remove unused services
+
 This one is a little weird. I got some power savings by removing alsa-utils, however, it removed a bunch of stuff we want like libcamera, raspi-config, and others. 
 
 
