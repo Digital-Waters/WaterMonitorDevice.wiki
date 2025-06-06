@@ -3,6 +3,10 @@ The camera is a core sensor and most of our monitoring device's size is dedicate
 
 This page assumes you already have your Raspberry Pi up and running. 
 
+Read and follow the [official Arducam guide to setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
+
+Once the camera is installed and working, you will need to setup the two LEDs that provide all the lighting. 
+
 ## Tools Needed
 * Electrical tape
 * Wire cutters / wire stripper
@@ -55,70 +59,9 @@ Before uploading the cam_code make sure the pi is tested for the camera module a
 6. Display and Keyboard/Mouse (or remote access setup)
 
 ### Step-by-Step Guide
-#### 1. Hardware Setup
-1. Power Off the Raspberry Pi: Ensure the Raspberry Pi Zero 2 W is powered off before connecting any hardware.
-2. Connect the Camera Module: 
-   - Attach the camera module to the Raspberry Pi Zero 2 W using the camera ribbon cable.
-   - Ensure the blue side of the cable is facing away from the Raspberry Pi board and insert the cable into the camera connector (CSI port) on the Raspberry Pi. Secure the connector by gently pressing the tabs on either side.
-3. Insert the MicroSD Card: Make sure the MicroSD card with the Raspberry Pi OS installed is inserted into the Raspberry Pi.
-
-#### 2. Connecting to your Raspberry Pi
-We use SSH to connect to our RPi. 
-On Windows: WinSCP, Putty. Visual Studio also has plugins that enable this.
-
-#### 3. Software Installation
-1. Power On the Raspberry Pi: Connect the power supply to the Raspberry Pi Zero 2 W and wait for it to boot up.
-2. Update the System: Open a terminal and run the following commands to update the system:
-   ```
-   sudo apt-get update
-   sudo apt-get upgrade
-   ```
-3. Enable the Camera Interface: Use the Raspberry Pi Configuration tool to enable the camera interface.
-   - Open the Raspberry Pi Configuration tool by running:
-     ```
-     sudo raspi-config
-     ```
-   - Navigate to `Interfacing Options` > `Camera` and select `Enable`.
-   - Reboot the Raspberry Pi for the changes to take effect:
-     ```
-     sudo reboot
-     ```
-4. Install Required Packages: Install the `libcamera` utilities which include `libcamera-hello`.
-   ```
-   sudo apt-get install libcamera-apps
-   ```
-
-#### 4. Testing the Camera Module
-1. Check Camera Connection: After rebooting, verify that the camera module is detected by running:
-   ```
-   vcgencmd get_camera
-   ```
-   The output should be:
-   ```
-   supported=1 detected=1
-   ```
-   This indicates that the camera module is supported and detected.
-
-2. Run `libcamera-hello` Command: Use the `libcamera-hello` command to test the camera module.
-   ```
-   libcamera-hello
-   ```
-   This command opens a preview window and displays the live camera feed. This is a good test to ensure that the camera module is working correctly.
-
-3. Capture an Image: Use the `libcamera-still` command to capture an image.
-   ```
-   libcamera-still -o test_image.jpg
-   ```
-   This command captures an image and saves it as `test_image.jpg` in the current directory.
-
-4. Record a Video: Use the `libcamera-vid` command to record a video.
-   ```
-   libcamera-vid -o test_video.h264 -t 10000
-   ```
-   This command records a 10-second video and saves it as `test_video.h264` in the current directory.
-
-5. View the Captured Image and Video: Use an image viewer or media player to view the captured image and video to ensure the camera module is working correctly.
+[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera intallation. 
 
 ### Troubleshooting
 - Camera Not Detected: If the camera is not detected (`vcgencmd get_camera` returns `detected=0`), check the ribbon cable connection and ensure it is properly seated in the CSI port.
 - No Image or Video Output: If no image or video is captured, ensure that the camera interface is enabled in the Raspberry Pi Configuration tool and that the camera module is properly connected.
+- See [the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) for more troubleshooting help.
