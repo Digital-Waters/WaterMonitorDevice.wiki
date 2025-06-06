@@ -42,10 +42,16 @@ You have a fully updated and stable Raspberry Pi that is ready to be setup with 
 # Running Our Software
 
 To run our software without errors, you'll need to install some libraries. run the following commands:
-* Tools and Utilities our apps use need to be installed
-** `pip install pynmea2`
-** `pip install pytz`
-** `pip install requests-toolbelt`
+* Tools and Utilities our apps use need to be installed:
+```
+pip install pynmea2
+pip install pytz
+pip install requests-toolbelt
+
+sudo apt-get install python3 python3-pip
+pip3 install requests requests-toolbelt
+```
 * Follow the Bullseye instructions to [setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
 * create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
 * Run our monitoring software from the CLI with `python mainloop.py`
+* Test to ensure the app runs without errors. Once it's running properly, [create a service to auto-run our app on system startup](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/Linux-Service-Auto%E2%80%90Start-Script).
