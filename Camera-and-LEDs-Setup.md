@@ -1,13 +1,12 @@
 # Overview
 The camera is a core sensor and most of our monitoring device's size is dedicated towards getting good images underwater without external light interference.
 
-This page assumes you already have your Raspberry Pi up and running. 
+This page assumes you already have your Raspberry Pi up and running. It will show you how to wire up your LEDs and install and configure the IMX462 camera.
 
-Read and follow the [official Arducam guide to setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
+## Install and Configure the IMX462 Camera
+[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. 
 
-Once the camera is installed and working, you will need to setup the two LEDs that provide all the lighting. 
-
-## Tools Needed
+## Tools Needed to Build and Install LEDs
 * Electrical tape
 * Wire cutters / wire stripper
 * Scissors
@@ -59,7 +58,7 @@ Before uploading the cam_code make sure the pi is tested for the camera module a
 6. Display and Keyboard/Mouse (or remote access setup)
 
 ### Step-by-Step Guide
-[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera intallation. 
+[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. 
 
 ### Troubleshooting
 - Camera Not Detected: If the camera is not detected (`vcgencmd get_camera` returns `detected=0`), check the ribbon cable connection and ensure it is properly seated in the CSI port.
