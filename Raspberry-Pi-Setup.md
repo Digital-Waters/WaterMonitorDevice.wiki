@@ -35,9 +35,9 @@ Ensure you have version 11 (bullseye)
 You have a fully updated and stable Raspberry Pi that is ready to be setup with Digital Waters hardware sensors and software. 
 
 # Connecting Sensors / Probes
-
+Once your rpi is setup, let's connect some sensors to it, install any required software, and make configuration changes. 
 1. [Setup your temperature sensor by following these steps.](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/How-to-Configure-the-Temperature-Sensor). 
-2. [Setup the LEDs to provide lighting for the camera.](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/How-To-Setup-the-Camera-and-LEDs-in-Enclosure)
+2. [Setup the camera and LEDs to provide lighting.](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/How-To-Setup-the-Camera-and-LEDs-in-Enclosure)
 
 # Running Our Software
 
@@ -51,7 +51,6 @@ pip install requests-toolbelt
 sudo apt-get install python3 python3-pip
 pip3 install requests requests-toolbelt
 ```
-* Follow the Bullseye instructions to [setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
 * create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
 * Run our monitoring software from the CLI with `python mainloop.py`
 * Test to ensure the app runs without errors. Once it's running properly, [create a service to auto-run our app on system startup](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/Linux-Service-Auto%E2%80%90Start-Script).
