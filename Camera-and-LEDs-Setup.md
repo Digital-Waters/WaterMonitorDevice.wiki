@@ -1,10 +1,10 @@
 # Overview
-The camera is a core sensor and most of our monitoring device's size is dedicated towards getting good images underwater without external light interference.
+The camera is a core sensor and a good portion of our monitoring device's size is dedicated towards getting good images underwater without external light interference.
 
-This page assumes you already have your Raspberry Pi up and running. It will show you how to wire up your LEDs and install and configure the IMX462 camera.
+This page assumes you already have your Raspberry Pi up and running. It will show you how install and configure the IMX462 camera and how to wire up your LEDs.
 
 ## Install and Configure the IMX462 Camera
-[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. 
+[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. Remember that **we use Pi 4 on Bullseye**.
 
 ## Tools Needed to Build and Install LEDs
 * Electrical tape
@@ -45,22 +45,3 @@ You should now have a diffuser with wiring for the LEDs and camera hanging out. 
 11. Attach your diffuser / camera unit to your enclosure (painters tape is recommended). 
 12. Attach the photo chamber so that the opening aligns with the diffuser.
 13. Secure the photo chamber to your waterproof electronics enclosure.
-
-# Software Setup
-Before uploading the cam_code make sure the pi is tested for the camera module and working
-
-### Requirements
-1. Raspberry Pi Zero 2 W
-2. Camera Module (e.g., Raspberry Pi Camera Module V2)
-3. Camera Ribbon Cable
-4. MicroSD Card (with Raspberry Pi OS installed)
-5. Power Supply
-6. Display and Keyboard/Mouse (or remote access setup)
-
-### Step-by-Step Guide
-[Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. 
-
-### Troubleshooting
-- Camera Not Detected: If the camera is not detected (`vcgencmd get_camera` returns `detected=0`), check the ribbon cable connection and ensure it is properly seated in the CSI port.
-- No Image or Video Output: If no image or video is captured, ensure that the camera interface is enabled in the Raspberry Pi Configuration tool and that the camera module is properly connected.
-- See [the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) for more troubleshooting help.
