@@ -1,5 +1,7 @@
 # GPS Sensor Setup
 
+GPS MODULE UNUSED After initial testing, we decided early on to not use the GPS sensor at all. 
+
 This guide will show how to set up the GPS sensor.
 <img src="https://github.com/Digital-Waters/WaterMonitorDevice/blob/Wiki_Images/Gpusensor.jpg?raw=true" alt="GPS Sensor" width="400"/>
 
