@@ -14,7 +14,8 @@ Start here if you got a brand new Raspberry Pi Zero 2 W (RPi for short, our offi
 1. Download the [official Raspberry Pi OS Imager software](https://www.raspberrypi.com/software/) if you don't already have it.
 2. Select the latest stable / legacy OS (Bullseye), your target device (RPi Zero 2 W), and your SD card (in your SD card reader, connected to your computer).
 ![rpi os imager1](https://github.com/user-attachments/assets/e5d356fa-099c-45b2-867a-28aa94d3ca32)
-3. Apply OS customization settings so that your device will automatically connect to your wifi and be immediately accessible to you via SSH.
+3. Apply OS customization settings, including wifi access info so that your device will automatically connect to your wifi and be immediately accessible to you via SSH. 
+USE YOUR PHONE HOTSPOT AS THE WIFI NETWORK THE DEVICE CONNECTS TO
 ![rpi os imager2](https://github.com/user-attachments/assets/5d3b1bc3-7285-4179-8dee-d2549203db9d)
 ![rpi os imager3](https://github.com/user-attachments/assets/f0a195ed-88ee-4f5e-ae9b-1104ad9326a9)
 4. Create the OS image on the SD card.
@@ -31,15 +32,20 @@ To upgraded the local libraries.
 `cat /etc/os-release`
 Ensure you have version 11 (bullseye)
 
-That's it! You have a fully updated and stable Raspberry Pi that is ready to be setup with Digital Waters monitoring hardware and software. 
+You have a fully updated and stable Raspberry Pi that is ready to be setup with Digital Waters hardware sensors and software. 
+
+# Connecting Sensors / Probes
+
+1. [Setup your temperature sensor by following these steps.](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/How-to-Configure-the-Temperature-Sensor). 
+2. [Setup the LEDs to provide lighting for the camera.](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/How-To-Setup-the-Camera-and-LEDs-in-Enclosure)
 
 # Running Our Software
 
 To run our software without errors, you'll need to install some libraries. run the following commands:
+* Tools and Utilities our apps use need to be installed
+** `pip install pynmea2`
+** `pip install pytz`
+** `pip install requests-toolbelt`
 * Follow the Bullseye instructions to [setup the IMX462 camera](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software). Be sure to install the camera via ribbon as well as the camera libraries and system configuration changes.
-* <instructions for IMX 219 here>
-* `pip install pynmea2`
-* `pip install pytz`
-* `pip install requests-toolbelt`
 * create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
 * Run our monitoring software from the CLI with `python mainloop.py`
