@@ -54,3 +54,6 @@ pip3 install requests requests-toolbelt
 * create a folder in your home directory, copy our source files into it. E.g.: `/home/username/dw/`
 * Run our monitoring software from the CLI with `python mainloop.py`
 * Test to ensure the app runs without errors. Once it's running properly, [create a service to auto-run our app on system startup](https://github.com/Digital-Waters/WaterMonitorDevice/wiki/Linux-Service-Auto%E2%80%90Start-Script).
+
+And that's it!
+The water monitor software should now be running on your rpi automatically on startup and use the camera and temperature sensor to collect accurate information about the water quality :D
