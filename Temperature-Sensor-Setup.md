@@ -1,6 +1,6 @@
 # DS18B20 Temperature Sensor Setup and Initialization
 
-This page provides instructions for setting up a DS18B20 temperature sensor on a Raspberry Pi Zero 2 W to capture temperature data in your water monitoring project.
+This page provides instructions for setting up a DS18B20 temperature sensor on a Raspberry Pi Zero 2 W to capture temperature data in your water monitoring project. See [the Amazon page for product we use](https://www.amazon.ca/dp/B094FKQ9BS?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2) for temperature component measurements and details.
 
 ## Tools Needed
 - Wire cutters/strippers
