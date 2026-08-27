@@ -2,6 +2,8 @@
 
 This page provides instructions for setting up a DS18B20 temperature sensor on a Raspberry Pi Zero 2 W to capture temperature data in your water monitoring project. See [the Amazon page for product we use](https://www.amazon.ca/dp/B094FKQ9BS?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2) for temperature component measurements and details.
 
+See [conductivity wiring guide](https://github.com/user-attachments/files/31526533/WQMD-conductivity-wiring.pdf) for temperature pin references.
+
 ## Tools Needed
 - Wire cutters/strippers
 - Electrical tape
