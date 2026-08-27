@@ -1,7 +1,7 @@
 # Overview
 The camera is a core sensor and a good portion of our monitoring device's size is dedicated towards getting good images underwater without external light interference.
 
-This page assumes you already have your Raspberry Pi up and running. It will show you how install and configure the IMX462 camera and how to wire up your LEDs.
+This page assumes you already have your Raspberry Pi up and running. It will show you how install and configure the IMX462 camera and how to wire up your LEDs. See [attached camera wiring guide](https://github.com/user-attachments/files/31526461/WQMD-camera-wiring.pdf).
 
 ## Install and Configure the IMX462 Camera
 [Follow the official Arducam guide](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/#software) to fully configure and test your camera installation. Remember that **we use Pi 4 on Bullseye**.
